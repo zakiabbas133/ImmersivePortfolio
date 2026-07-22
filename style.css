@@ -442,13 +442,19 @@ html {
     scroll-behavior: smooth
 }
 
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
 body {
     margin: 0;
     background: var(--black);
     color: #f4f3ef;
     font-family: var(--display);
     cursor: none;
-    overflow-x: hidden
 }
 
 body.light {
