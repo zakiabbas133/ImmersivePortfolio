@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Syed Zaki Abbas is a React Native developer building production-ready mobile experiences for Android and iOS.">
+    <title>Syed Zaki Abbas — Mobile Systems Engineer</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Syed Zaki Abbas home">
+            <span class="brand-mark">SZ</span>
+            <span class="brand-name">SYED ZAKI <b>ABBAS</b></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a class="nav-link active" href="#home"><b class="nav-index">01</b><span>Home</span></a>
+            <a class="nav-link" href="#about"><b class="nav-index">02</b><span>About</span></a>
+            <a class="nav-link" href="#education"><b class="nav-index">03</b><span>Education</span></a>
+            <a class="nav-link" href="#skills"><b class="nav-index">04</b><span>Skills</span></a>
+            <a class="nav-link" href="#work"><b class="nav-index">05</b><span>Work</span></a>
+            <a class="nav-link" href="#contact"><b class="nav-index">06</b><span>Contact</span></a>
+        </nav>
+        <div class="header-actions">
+            <span class="availability"><i></i> Available to work</span>
+            <button class="theme-toggle magnetic" type="button" aria-label="Switch theme"><span
+                    class="theme-icon">◐</span></button>
+            <button class="menu-toggle" type="button" aria-label="Open navigation"><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="eyebrow-line"></span> React Native / Mobile Engineering</p>
+                <h1>Building the<br><em>invisible</em> layer<br>of great apps<span class="accent">.</span></h1>
+                <p class="hero-intro">I turn complex product ideas into calm, high-performance mobile experiences for
+                    Android and iOS.</p>
+                <div class="hero-ctas">
+                    <a class="button button-primary magnetic" href="assets/cv/SyedZakiResume.pdf" target="_blank"
+                        rel="noopener" download="SyedZakiResume.pdf">Download/View CV <span>↗</span></a>
+                    <a class="text-link" href="#contact">Start a conversation <span>→</span></a>
+                </div>
+            </div>
+            <div class="hero-visual reveal reveal-delay">
+                <div class="visual-label label-top">FIELD NOTE / 2026 <span>●</span></div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="phone phone-back">
+                    <div class="phone-screen screen-back"><span class="screen-chip"></span><span
+                            class="screen-line long"></span><span class="screen-line"></span><span
+                            class="screen-block"></span></div>
+                </div>
+                <div class="phone phone-front">
+                    <div class="phone-island"></div>
+                    <div class="phone-screen screen-front">
+                        <div class="app-top"><span>ODDA</span><span class="signal">•••</span></div>
+                        <div class="app-greeting">Good morning,<br><strong>Shift ready.</strong></div>
+                        <div class="route-card"><span class="route-icon">↗</span><span><small>ACTIVE
+                                    ROUTE</small><b>Islamabad → Lahore</b></span><i>›</i></div>
+                        <div class="map-lines"><span></span><span></span><b></b><i></i></div>
+                        <div class="app-footer">
+                            <span>◉<small>Track</small></span><span>▤<small>Orders</small></span><span
+                                class="selected">⌁<small>Profile</small></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="float-tag tag-react">React Native <span>✦</span></div>
+                <div class="float-tag tag-years"><strong>05+</strong><span>years shipping<br>mobile products</span>
+                </div>
+                <div class="visual-label label-bottom">33.6844° N / 73.0479° E <span>↘</span></div>
+            </div>
+        </section>
+
+        <section class="marquee-band" aria-label="Specialties">
+            <div class="marquee-track"><span>PRODUCT THINKING</span><b>✳</b><span>NATIVE
+                    PERFORMANCE</span><b>✳</b><span>PRODUCTION RELEASES</span><b>✳</b><span>PRODUCT
+                    THINKING</span><b>✳</b><span>NATIVE PERFORMANCE</span><b>✳</b></div>
+        </section>
+
+        <section class="about section section-light" id="about">
+            <div class="section-heading reveal">
+                <p class="eyebrow">02 / The person behind the pixels</p>
+                <h2>Good software feels<br><em>inevitable.</em></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-lead reveal">
+                    <p class="large-copy">I’m <strong>Syed Zaki Abbas</strong>, a React Native developer based in
+                        Pakistan. For 5+ years, I’ve worked at the intersection of product intent and technical reality.
+                    </p>
+                    <p>I care about the details users never have to think about: a tap that responds instantly, a map
+                        that stays clear, a release that survives the real world.</p><a class="text-link dark-link"
+                        href="#contact">More about my approach <span>→</span></a>
+                </div>
+                <div class="stats reveal reveal-delay">
+                    <div class="stat"><strong>05<span>+</span></strong><small>Years of experience</small></div>
+                    <div class="stat"><strong>02</strong><small>Platforms shipped</small></div>
+                    <div class="stat"><strong>∞</strong><small>Curiosity</small></div>
+                </div>
+            </div>
+            <div class="timeline-wrap reveal">
+                <div class="timeline-label">Journey / 2019—Now</div>
+                <div class="timeline-item"><span class="timeline-year">2023—Now</span>
+                    <div>
+                        <h3>React Native Developer <a class="timeline-action" target="_blank"
+                                href="https://www.intercargo.com/"
+                                aria-label="View React Native Developer details">↗</a></h3>
+                        <p>Intercargo Logistics Simplified <b>•</b> Islamabad</p><small>Logistics solutions · APIs ·
+                            Push
+                            notifications · Location tracking · Performance optimization</small>
+                    </div>
+                </div>
+                <div class="timeline-item"><span class="timeline-year">2021—23</span>
+                    <div>
+                        <h3>React Native Developer <a class="timeline-action" target="_blank"
+                                href="https://immentia.com/" aria-label="View React Native Developer details">↗</a></h3>
+                        <p>Immentia SMC Pvt Ltd <b>•</b> Islamabad</p>
+                        <small>
+                            Cross-platform applications · Firebase integrations · UI improvements
+                        </small>
+                    </div>
+                </div>
+                <div class="timeline-item"><span class="timeline-year">2019—21</span>
+                    <div>
+                        <h3>ASP .Net Developer <a class="timeline-action" target="_blank" href="https://immentia.com/"
+                                aria-label="View ASP .Net Developer details">↗</a></h3>
+                        <p>Immentia SMC Pvt Ltd <b>•</b> Islamabad</p><small>Scalable web solutions · C# development ·
+                            API integrations · Application maintenance</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="education section" id="education">
+            <div class="education-intro reveal">
+                <p class="eyebrow">03 / The foundation</p>
+                <h2>Curiosity<br>became a<br><em>practice.</em></h2>
+                <p class="section-note">A computer science foundation, shaped by years of building for people, teams, and the unpredictable conditions of the real world.</p>
+            </div>
+            <div class="education-list reveal reveal-delay">
+                <article class="education-card"><span class="education-number">01</span><div><p class="education-type">Bachelor's degree / 2015—2019</p><h3>Bachelor of Science<br>in Computer Science</h3><p class="education-school">Capital University of Science and Technology <b>•</b> Islamabad</p><span class="education-detail">Systems thinking · Algorithms · Software engineering</span></div><span class="education-mark">BS<br><small>CS</small></span></article>
+                <article class="education-card"><span class="education-number">02</span><div><p class="education-type">Intermediate / Computer Science</p><h3>Intermediate<br>Sciences</h3><p class="education-school">Beaconhouse School System, Margalla Campus <b>•</b> Islamabad</p><span class="education-detail">Mathematics · Computer science · Analytical thinking</span></div><span class="education-mark">ICS</span></article>
+            </div>
+            <div class="education-foot reveal"><span>Education / 02 milestones</span><span>From fundamentals to field systems</span></div>
+        </section>
+
+        <section class="skills section" id="skills">
+            <div class="section-heading reveal">
+                <p class="eyebrow">04 / The toolkit</p>
+                <h2>Fluent in the<br><em>full picture.</em></h2>
+                <p class="section-note">The best mobile work happens when engineering, product, and empathy share the
+                    same room.</p>
+            </div>
+            <div class="skills-layout">
+                <div class="skill-orbit reveal">
+                    <div class="skill-core">RN<span>+</span><small>STACK</small></div>
+                    <div class="skill-node node-a">Expo</div>
+                    <div class="skill-node node-b">Firebase</div>
+                    <div class="skill-node node-c">TypeScript</div>
+                    <div class="skill-node node-d">Maps</div>
+                    <div class="skill-node node-e">Redux</div>
+                </div>
+                <div class="skill-list reveal reveal-delay">
+                    <div class="skill-row"><span>01</span>
+                        <h3>Mobile development</h3>
+                        <p>React Native · Expo · Navigation · Expo Router · Redux · Context API · TypeScript ·
+                            JavaScript</p>
+                    </div>
+                    <div class="skill-row"><span>02</span>
+                        <h3>Backend & cloud</h3>
+                        <p>Firebase Auth · Firestore · Storage · REST APIs · RTK Query</p>
+                    </div>
+                    <div class="skill-row"><span>03</span>
+                        <h3>Native delivery</h3>
+                        <p>Android Studio · Xcode · Gradle · EAS Build · Git · App Store Connect</p>
+                    </div>
+                    <div class="skill-row"><span>04</span>
+                        <h3>Experience layer</h3>
+                        <p>Reanimated · Gesture Handler · Notifee · Mapbox · Image Picker · File System</p>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-index reveal"><span class="skills-index-label">Skills</span><div class="skills-pills"><span>React Native</span><span>Expo Router</span><span>TypeScript</span><span>Firebase</span><span>Redux Toolkit</span><span>Reanimated</span><span>Mapbox</span><span>Notifee</span><span>REST APIs</span><span>EAS Build</span><span>Gradle</span><span>App Store Connect</span></div><span class="skills-index-mark">∞</span></div>
+        </section>
+
+        <section class="work section section-light" id="work">
+            <div class="work-intro">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">06 / Selected work</p>
+                    <h2>Built for the<br><em>real world.</em></h2>
+                </div>
+                <p class="section-note reveal">A few things I’ve helped bring from a blank canvas to a user’s home
+                    screen.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card reveal" data-project="odda" role="button" tabindex="0"
+                    aria-label="Open ODDA project details">
+                    <div class="project-visual project-odda"><span class="project-index">01 / 08</span>
+                        <div class="mini-device">
+                            <div class="mini-map"><i></i><b></b></div>
+                            <div class="mini-ui"><small>ACTIVE DELIVERY</small><strong>12 stops
+                                    today</strong><span></span></div>
+                        </div><span class="project-scribble">↗</span>
+                    </div>
+                    <div class="project-meta">
+                        <div>
+                            <p>Intercargo Logistics / 2024</p>
+                            <h3>ODDA <a class="timeline-action" target="_blank"
+                                    href="https://play.google.com/store/apps/details?id=com.intercargo.odda&hl=en"
+                                    aria-label="View ODDA App">↗</a></h3><span>Production logistics workflows for cargo
+                                teams, routes, and real-time field operations.</span>
+                        </div><span class="project-arrow">↗</span>
+                    </div>
+                    <div class="tags"><span>React Native</span><span>Firebase</span><span>Maps</span></div>
+                </article>
+                <article class="project-card reveal reveal-delay" data-project="chalo25" role="button" tabindex="0"
+                    aria-label="Open Chalo25 project details">
+                    <div class="project-visual project-chalo"><span class="project-index">02 / 08</span>
+                        <div class="chalo-shape">C<span>25</span></div>
+                    </div>
+                    <div class="project-meta">
+                        <div>
+                            <p>Independent / 2023</p>
+                            <h3>Chalo25 <a class="timeline-action" target="_blank"
+                                    href="https://play.google.com/store/apps/details?id=com.chalo25"
+                                    aria-label="View Chalo25 App">↗</a></h3><span>A focused mobile experience shaped
+                                around fast, clear, and friendly everyday interactions.</span>
+                        </div><span class="project-arrow">↗</span>
+                    </div>
+                    <div class="tags"><span>Expo</span><span>TypeScript</span></div>
+                </article>
+                <article class="project-card project-emoji reveal" data-project="emoji" role="button" tabindex="0"
+                    aria-label="Open AI Emoji Maker project details">
+                    <div class="project-visual"><span class="project-index">03 / 04</span>
+                        <div class="emoji-art"><span>✦</span><b>AI</b><i>☺</i></div>
+                    </div>
+                    <div class="project-meta">
+                        <div>
+                            <p>App Store / 2025</p>
+                            <h3>AI Emoji Maker</h3><span>Describe an idea, then turn it into a custom emoji.</span>
+                        </div><span class="project-arrow">↗</span>
+                    </div>
+                    <div class="tags"><span>React Native</span><span>AI workflow</span></div>
+                </article>
+                <article class="project-card project-reminder reveal reveal-delay" data-project="reminder" role="button"
+                    tabindex="0" aria-label="Open Reminder Mate project details">
+                    <div class="project-visual"><span class="project-index">04 / 04</span>
+                        <div class="reminder-art"><span>09:41</span><b>Remember<br>what matters.</b><i>✓</i></div>
+                    </div>
+                    <div class="project-meta">
+                        <div>
+                            <p>App Store / 2025</p>
+                            <h3>Reminder Mate</h3><span>Smart reminders that stay with you until the task is
+                                done.</span>
+                        </div><span class="project-arrow">↗</span>
+                    </div>
+                    <div class="tags"><span>iOS</span><span>Productivity</span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="systems section" id="systems">
+            <div class="systems-header reveal">
+                <p class="eyebrow">07 / Under the hood</p>
+                <h2>Calm under<br><em>complexity.</em></h2>
+                <p class="section-note">Production is where good intentions become observable systems. Here’s how I
+                    think through it.</p>
+            </div>
+            <div class="terminal reveal reveal-delay">
+                <div class="terminal-top"><span><i></i><i></i><i></i></span><small>zaki /
+                        mobile-engineering.log</small><b>● LIVE</b></div>
+                <div class="terminal-body">
+                    <div class="terminal-line"><span>01</span><code><b class="pink">const</b> <em>focus</em> = [</code>
+                    </div>
+                    <div class="terminal-line"><span>02</span><code><i>  'native configuration'</i>,</code></div>
+                    <div class="terminal-line"><span>03</span><code><i>  'reliable data flows'</i>,</code></div>
+                    <div class="terminal-line"><span>04</span><code><i>  'human-scale interfaces'</i></code></div>
+                    <div class="terminal-line"><span>05</span><code>];</code></div>
+                    <div class="terminal-divider"></div>
+                    <div class="terminal-log"><span>→</span> Firebase collections synced <b>OK</b></div>
+                    <div class="terminal-log"><span>→</span> Background location active <b>OK</b></div>
+                    <div class="terminal-log"><span>→</span> Release pipeline verified <b>OK</b></div>
+                </div>
+                <div class="terminal-side">
+                    <p>Expertise / 03</p>
+                    <h3>Mobile<br>features</h3>
+                    <ul>
+                        <li>Push notifications</li>
+                        <li>Background location</li>
+                        <li>Maps & polylines</li>
+                        <li>Authentication systems</li>
+                        <li>Document uploads</li>
+                        <li>Route optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="problem section section-light">
+            <div class="section-heading reveal">
+                <p class="eyebrow">08 / What gets solved</p>
+                <h2>Make hard things<br><em>feel simple.</em></h2>
+            </div>
+            <div class="problem-grid">
+                <article class="problem-card reveal"><span>01</span>
+                    <h3>Production<br>debugging</h3>
+                    <p>Native modules, permissions, Gradle builds, and device compatibility. Problems are just systems
+                        asking better questions.</p>
+                </article>
+                <article class="problem-card reveal reveal-delay"><span>02</span>
+                    <h3>User experience<br>improvements</h3>
+                    <p>Keyboard handling, shimmer loaders, swipe interactions, custom map markers, and the small moments
+                        that create trust.</p>
+                </article>
+                <article class="problem-card reveal"><span>03</span>
+                    <h3>App store<br>delivery</h3>
+                    <p>From App Store Connect to Google Play Console, OTA updates, and the last mile between “done” and
+                        shipped.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="contact-copy reveal">
+                <p class="eyebrow">09 / Make a move</p>
+                <h2>Let's build<br>something<br><em>useful.</em></h2>
+                <p>Have a product in mind, a complicated problem, or a role that needs a mobile engineer? I’d like to
+                    hear about it.</p><a class="email-link" href="mailto:zakiabbas133@gmail.com">zakiabbas133@gmail.com
+                    <span>↗</span></a>
+            </div>
+            <form class="contact-form reveal reveal-delay"><label>Your name<input type="text" name="name"
+                        placeholder="Jane Smith" required></label><label>Your email<input type="email" name="email"
+                        placeholder="jane@company.com" required></label><label>What are we making?<textarea
+                        name="message" rows="3" placeholder="A few words about the idea..."
+                        required></textarea></label><button class="button button-light magnetic" type="submit">Send a
+                    message <span>↗</span></button>
+                <p class="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <div class="project-modal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" type="button" aria-label="Close project details">×</button>
+            <div class="modal-art" aria-hidden="true"></div>
+            <div class="modal-copy">
+                <p class="eyebrow modal-kicker"></p>
+                <h2 id="modal-title"></h2>
+                <p class="modal-description"></p>
+                <div class="modal-tags"></div><a class="button button-primary modal-link" target="_blank"
+                    rel="noreferrer">View app <span>↗</span></a>
+            </div>
+        </section>
+    </div>
+
+    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">SZ</span><span
+                class="brand-name">SYED ZAKI <b>ABBAS</b></span></a>
+        <p>React Native Developer</p>
+        <div class="footer-links">
+            <a target="_blank" href="https://www.linkedin.com/in/syedzakiabbas/">LinkedIn
+                ↗</a>
+        </div>
+        <small>© 2026 / Syed Zaki Abbas.</small>
+    </footer>
+    <button class="scroll-top" type="button" aria-label="Scroll to top"><svg viewBox="0 0 56 56" aria-hidden="true">
+            <circle class="scroll-track" cx="28" cy="28" r="24"></circle>
+            <circle class="scroll-progress" cx="28" cy="28" r="24"></circle>
+        </svg><span class="scroll-percent"></span><i>↑</i></button>
+    <script src="script.js"></script>
+</body>
+
+</html>
